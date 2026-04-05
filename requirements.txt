@@ -1,0 +1,10 @@
+Flask==3.0.0
+requests==2.31.0
+python-dotenv
+python-whois
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-Login
+Flask-Limiter
+celery
+redis
